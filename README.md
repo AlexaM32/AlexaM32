@@ -6,15 +6,15 @@
 
 <p align="left">About Me </p>
 
-- 🎓 I'm an IT student at George Mason University (Cybersecurity Concentration)
+- I'm an IT student at George Mason University (Cybersecurity Concentration)
 
-- 🔭 I’m currently working on a Resume Optimization Agent
+- I’m currently working on a Resume Optimization Agent
   
-- 🌱 I’m currently learning Ai Agent Design
+- I’m currently learning Ai Agent Design
   
-- 👨‍💻 All of my projects are available at [https://github.com/AlexaM32](https://github.com/AlexaM32)
+- All of my projects are available at [https://github.com/AlexaM32](https://github.com/AlexaM32)
 
-- 📫 How to reach me **Alexa.meyer32@gmail.com**
+How to reach me **Alexa.meyer32@gmail.com**
   
 <p align="left">Connect with me:</p>
 <p align="left">
